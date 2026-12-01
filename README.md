@@ -1,6 +1,7 @@
 # REVUP for iOS Integration
 [![GitHub package.json version](https://img.shields.io/badge/iOS-1.2.2-blue)](../../releases)
 [![GitHub package.json version](https://img.shields.io/badge/Android-1.0.7-blue)](https://github.com/tnkfactory/REVUP-ANDROID-SDK)
+[![GitHub package.json version](https://img.shields.io/badge/Flutter-1.4.0-blue)](https://github.com/revup-tnk/REVUP-Flutter-Plugin)
 
 - 지원 환경 : **iOS 15.0 + / iPadOS 15.0 + / Xcode 26.2 +**
 <details>
