@@ -1,0 +1,573 @@
+{
+  "originHash" : "f5f80d149bb1858d1ad734cd88a7ff0c68995e2d56567ef9cb468a9dca3a1cd7",
+  "pins" : [
+    {
+      "identity" : "adsglobalpackage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bytedance/AdsGlobalPackage.git",
+      "state" : {
+        "revision" : "d7ec8fa99f19fd0e715c228322752541f8cb61f9",
+        "version" : "8.3.0-release.9"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
+      "state" : {
+        "revision" : "02544c3400d228cce5718e22f71f8d02787ba91e",
+        "version" : "13.6.4"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-bidmachine",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-BidMachine.git",
+      "state" : {
+        "revision" : "a5521eecce51269b45c16995016b0f6200da09fc",
+        "version" : "308020000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-chartboost",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Chartboost.git",
+      "state" : {
+        "revision" : "deec51a865bb84c82c1a5b78abd5c214af787620",
+        "version" : "9140200.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-fyber",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Fyber.git",
+      "state" : {
+        "revision" : "8d2c1edb91241a1033e670e399149500a4f28958",
+        "version" : "8050000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-google",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Google.git",
+      "state" : {
+        "revision" : "35526db94c252faa9c614fe2f3a554a5b5460980",
+        "version" : "13110000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-googleadsmanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-GoogleAdsManager.git",
+      "state" : {
+        "revision" : "e8d81830eeab3c98bfcabe9b5178a1127c280e16",
+        "version" : "13110000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-inmobi",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-InMobi.git",
+      "state" : {
+        "revision" : "9d0503be31c91329f64a8a6aa5a601bf9473dc84",
+        "version" : "11050000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-ironsource",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-IronSource.git",
+      "state" : {
+        "revision" : "65e4b6d57d63c8736620eb2dbd1584af7b107b77",
+        "version" : "906010000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-liftoff",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Liftoff.git",
+      "state" : {
+        "revision" : "2a852a82e738c6f50375d8e939e5c981ff872473",
+        "version" : "7070800.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-line",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Line.git",
+      "state" : {
+        "revision" : "60e4f41099318ad7fc46422abfc828fec61a5930",
+        "version" : "3010102.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-meta",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Meta.git",
+      "state" : {
+        "revision" : "188bc8eb010fe4d4ea8e897b9358ec6d66004abb",
+        "version" : "6220004.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-mintegral",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Mintegral.git",
+      "state" : {
+        "revision" : "82049767dca57c2bbbd27fe1056d189a08ed69e8",
+        "version" : "801070001.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-moloco",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Moloco.git",
+      "state" : {
+        "revision" : "4e22dc3493bd66744d923b4b69e5a211ed90e9de",
+        "version" : "4110100.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-ogury",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Ogury.git",
+      "state" : {
+        "revision" : "73c96845b5b6516f90bacc3f7adcffb56915ed4d",
+        "version" : "5030100.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-pangle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Pangle.git",
+      "state" : {
+        "revision" : "6399b1c34b726bf40a13a4e813571d4e96cda90e",
+        "version" : "803000900.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-pubmatic",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-PubMatic.git",
+      "state" : {
+        "revision" : "dee7bb726be3aa837db0f3e115beb4f5df4a7673",
+        "version" : "5040100.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-unityads",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-UnityAds.git",
+      "state" : {
+        "revision" : "9c7c74f903ab027c35e08c861ca9325b802ee354",
+        "version" : "4210000.0.0"
+      }
+    },
+    {
+      "identity" : "bidmachine-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bidmachine/BidMachine-SPM.git",
+      "state" : {
+        "revision" : "abe2bcd7034a47d727513a73a8234702aa24b57d",
+        "version" : "3.8.2"
+      }
+    },
+    {
+      "identity" : "bigoads-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bigo-ads/BigoADS-Swift-Package.git",
+      "state" : {
+        "revision" : "c6b1b8026768c41e9b14a9d656ce63e8953e6313",
+        "version" : "6.1.0"
+      }
+    },
+    {
+      "identity" : "chartboost-monetization-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChartBoost/chartboost-monetization-ios-sdk.git",
+      "state" : {
+        "revision" : "d2a881de21d2ab31256709fb39732ae1713e0942",
+        "version" : "9.14.2"
+      }
+    },
+    {
+      "identity" : "dtexchangesdk-ios-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git",
+      "state" : {
+        "revision" : "45a053f52545ad4816e771435f964f6a091dc932",
+        "version" : "8.5.0"
+      }
+    },
+    {
+      "identity" : "fbaudiencenetwork",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/facebook/FBAudienceNetwork.git",
+      "state" : {
+        "revision" : "26100d29de1cdb6753d7c602391f6fc6d29f6507",
+        "version" : "6.22.0"
+      }
+    },
+    {
+      "identity" : "inmobisdk-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/InMobi/InMobiSDK-Swift-Package.git",
+      "state" : {
+        "revision" : "5f05204ee19eb85625727cba50f47d9bd48f376e",
+        "version" : "11.5.0"
+      }
+    },
+    {
+      "identity" : "mintegraladsdk-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git",
+      "state" : {
+        "revision" : "71e78da3d6070792c2216fef333daa652411f3a7",
+        "version" : "8.1.7"
+      }
+    },
+    {
+      "identity" : "moloco-sdk-ios-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/moloco/moloco-sdk-ios-spm.git",
+      "state" : {
+        "revision" : "f279a5fa1b3cdc80fa7f4a9c44d420648cf9b226",
+        "version" : "4.11.1"
+      }
+    },
+    {
+      "identity" : "ogury-sdk-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Ogury/ogury-sdk-spm.git",
+      "state" : {
+        "revision" : "772e7dd63b23d4b0aa12569515940cbb8dc0659f",
+        "version" : "5.3.1"
+      }
+    },
+    {
+      "identity" : "omsdk-appodeal-ios-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bidmachine/OMSDK-Appodeal-iOS-Package",
+      "state" : {
+        "revision" : "4bf273b11b7e54055272330ee2a2329b0f1d19e9",
+        "version" : "1.6.3"
+      }
+    },
+    {
+      "identity" : "openwrapsdk-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/PubMatic/OpenWrapSDK-Swift-Package.git",
+      "state" : {
+        "revision" : "b85262607bdd782d67c934c4e0fa9d4520f7b456",
+        "version" : "5.4.1"
+      }
+    },
+    {
+      "identity" : "revup-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUP-SPM.git",
+      "state" : {
+        "revision" : "835399862245c8161f05f6950580f4d18f64b09d",
+        "version" : "1.2.3"
+      }
+    },
+    {
+      "identity" : "revupluckyevent-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPLuckyEvent-SPM.git",
+      "state" : {
+        "revision" : "269dbaafc0b4e01b12682258cc02d3071b8d46b5",
+        "version" : "1.2.3"
+      }
+    },
+    {
+      "identity" : "revupmediaadmanager-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaAdManager-SPM.git",
+      "state" : {
+        "revision" : "3c5510b6ac9056e668d849e0f0a0d5108354c841",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediaadmob-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaAdMob-SPM.git",
+      "state" : {
+        "revision" : "5e6cad84aa44337f54feec67abcfe2135b995804",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediachartboost-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaChartBoost-SPM.git",
+      "state" : {
+        "revision" : "47cac035f030cda682ae8c6f178873d7287c86e1",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamax-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMax-SPM.git",
+      "state" : {
+        "revision" : "e7877b5952c6d788768b8c2ee69791298e874d50",
+        "version" : "1.2.1"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapteradmanager-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterAdManager-SPM.git",
+      "state" : {
+        "revision" : "aedb5ecdc325d6ba14c549f8067dd0c98e22aa5c",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapteradmob-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterAdMob-SPM.git",
+      "state" : {
+        "revision" : "c50d4306674e6b5514245c7ace54fef38ee5047a",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterbidmachine-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterBidMachine-SPM.git",
+      "state" : {
+        "revision" : "e95d8377baab716ca22087680926409c8f00e58a",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterbigo-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterBigo-SPM.git",
+      "state" : {
+        "revision" : "e9eef22845d1d409c95f4767f54db16aa53351ad",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterchartboost-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterChartBoost-SPM.git",
+      "state" : {
+        "revision" : "97b82922c1302162e13e01e8cf4b4e2fc361bac8",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterdtexchange-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterDTExchange-SPM.git",
+      "state" : {
+        "revision" : "53bc5060fcd374cbe1ea0445215401d9b42bd7d6",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterfan-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterFan-SPM.git",
+      "state" : {
+        "revision" : "6843a573e1539a8582bf2f27fc74601471a1f205",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterinmobi-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterInMobi-SPM.git",
+      "state" : {
+        "revision" : "d035cb468529279a2649cfb59ee1622aeeefe58d",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterironsource-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterIronSource-SPM.git",
+      "state" : {
+        "revision" : "dbc67c11303dd18bd9189d9f93923b86bab50dfe",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterline-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterLine-SPM.git",
+      "state" : {
+        "revision" : "88480a4430bb185662c23913d7327cd19952be4c",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadaptermobvista-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterMobVista-SPM.git",
+      "state" : {
+        "revision" : "53827a433d2ae58d485a10a841cc3ebc27f5c2e5",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadaptermoloco-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterMoloco-SPM.git",
+      "state" : {
+        "revision" : "fc776ae1b71e4b4de45edd66b3d24f039f3a9490",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterogury-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterOgury-SPM.git",
+      "state" : {
+        "revision" : "62ea96b9be58a053c425574af63b395043b8d970",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterpangle-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterPangle-SPM.git",
+      "state" : {
+        "revision" : "70de7f752823933321df559e5e2ee144b6df36d6",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterpubmatic-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterPubMatic-SPM.git",
+      "state" : {
+        "revision" : "6af5899783c82e8adaa6ef8b897ea328dc8e0abe",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadapterunityads-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterUnityAds-SPM.git",
+      "state" : {
+        "revision" : "d2e7b0ed276bc970a9d7285b70281b516111d834",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamaxadaptervungle-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMaxAdapterVungle-SPM.git",
+      "state" : {
+        "revision" : "863fe19b2ce96772b854d4921e16eb50732bc5d6",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediamobvista-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaMobVista-SPM.git",
+      "state" : {
+        "revision" : "d28d46e21f5fdaf5c9ba727c0f7a6b1a9d97ae3f",
+        "version" : "1.2.3"
+      }
+    },
+    {
+      "identity" : "revupmediapangle-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaPangle-SPM.git",
+      "state" : {
+        "revision" : "b978748fbeeec10765c47be4d83499563ffbbe43",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "revupmediatnkpub-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaTnkPub-SPM.git",
+      "state" : {
+        "revision" : "080d97ab166e77d845f53d971dcda4dd6374a81a",
+        "version" : "1.2.1"
+      }
+    },
+    {
+      "identity" : "revupmediavungle-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/revup-tnk/REVUPMediaVungle-SPM.git",
+      "state" : {
+        "revision" : "6f1aba0b78e04f3b36617092904b5a5edeff4d1b",
+        "version" : "1.2.0"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-fivead",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ly-ads-network/swift-package-manager-fivead.git",
+      "state" : {
+        "revision" : "8b03d98842197affbf9a43e169773eeaf3356625",
+        "version" : "3.1.1"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-mobile-ads",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
+      "state" : {
+        "revision" : "d1fa1f5c1dfe3b43d56c73f4de388ad3316618bc",
+        "version" : "13.11.0"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-user-messaging-platform",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git",
+      "state" : {
+        "revision" : "13b248eaa73b7826f0efb1bcf455e251d65ecb1b",
+        "version" : "3.1.0"
+      }
+    },
+    {
+      "identity" : "unity-ad-quality-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/Unity-Ad-Quality-Swift-Package",
+      "state" : {
+        "revision" : "0300efe4c5d633f0496a4dd772e9cdbb0130847c",
+        "version" : "9.12.1"
+      }
+    },
+    {
+      "identity" : "unity-ads-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Unity-Technologies/Unity-Ads-Swift-Package.git",
+      "state" : {
+        "revision" : "09bdf0e27186667f381196f57ceece714c8917a2",
+        "version" : "4.21.0"
+      }
+    },
+    {
+      "identity" : "unity-mediation-iads-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/Unity-Mediation-iAds-Swift-Package.git",
+      "state" : {
+        "revision" : "81522d737cfc19539ebbee4425c1dffab0463f53",
+        "version" : "9.6.1"
+      }
+    },
+    {
+      "identity" : "vungleadssdk-swiftpackagemanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git",
+      "state" : {
+        "revision" : "5db4a9115ab3d8353c1143cb67a4b76122b415b7",
+        "version" : "7.7.8"
+      }
+    }
+  ],
+  "version" : 3
+}
